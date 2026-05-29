@@ -1,0 +1,6 @@
+{
+  "name": "Bay of Bengal News Photo Card Studio",
+  "description": "Create professional, viral-ready news photo cards and social media graphics with stunning templates and AI-powered text generators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
